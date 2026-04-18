@@ -1,0 +1,20 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "OmegaMC Launcher - v1.0.0"
+
+[ejs.landing]
+mediaGitHubURL = "https://launcher.omegamc.it"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "https://discord.omegamc.it"
+
+[ejs.settings]
+sourceGithubLink = "https://discord.omegamc.it"
+supportLink = "https://discord.omegamc.it"
+
+[ejs.welcome]
+welcomeHeader = "BENVENUTO/A SU OMEGAMC"
+welcomeDescription = ""
+welcomeDescCTA = "Copyright © 2026 OmegaMC Studios"
